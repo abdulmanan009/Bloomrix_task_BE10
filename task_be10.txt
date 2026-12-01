@@ -1,0 +1,56 @@
+Software Engineering / PHP & Laravel
+BE10 - Backend Fundamentals and Mini Project
+Description
+Study the following topics:
+• Backend application architecture.
+• Client-server communication.
+• Request-response lifecycle.
+• Separation of concerns.
+• Basic MVC architecture:
+o Model
+o View
+o Controller
+• Business logic vs. presentation logic.
+• Database-driven application workflow.
+• Input validation.
+• Authentication fundamentals.
+• Password hashing:
+o password_hash()
+o password_verify()
+• Authorization fundamentals.
+• Basic web application security:
+o SQL injection
+o XSS
+o CSRF
+o Password security
+• Git branching and pull request workflow.
+• Debugging and error logging.
+
+Instructions
+Consolidate the PHP and database concepts learned during the first nine days. Understand how a backend application is structured and how different components work together.
+
+
+Assignment Details
+Description
+Build an Employee Management System using core PHP and MySQL.
+Assignment Requirements:
+1. Create a database with:
+o Users
+o Employees
+o Departments
+2. Implement user registration and login.
+3. Store passwords securely using PHP password hashing.
+4. Implement employee CRUD operations.
+5. Implement department CRUD operations.
+6. Associate employees with departments.
+7. Implement employee search and filtering.
+8. Add pagination to the employee listing.
+9. Implement basic role-based access:
+o Admin
+o Regular user
+10. Restrict employee creation and deletion to authorized users.
+11. Use prepared statements for database queries.
+12. Separate database, model/business logic, controller, and view responsibilities.
+13. Add server-side validation.
+14. Handle errors gracefully.
+15. Upload the project to GitHub with a README explaining setup and functionality
